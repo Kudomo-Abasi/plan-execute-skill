@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Execute"
+  short_description: "Plan, task, execute, and verify work"
+  default_prompt: "Use $plan-execute to plan and implement this multi-step goal."
