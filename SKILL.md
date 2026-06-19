@@ -62,8 +62,12 @@ instead of this generic one.
    - Otherwise, proceed unless a critical ambiguity or blocker requires user
      input.
 
-4. **Write `plan-execute-tasks.csv`**
+4. Write a task CSV
    - Create it in the project root unless repo instructions specify otherwise.
+   - **Name the file based on the goal** — convert the goal to a short kebab-case slug:
+     - `"Add dark mode support"` → `dark-mode-tasks.csv`
+     - `"Refactor auth to Supabase"` → `auth-refactor-tasks.csv`
+     - `"Check for lazy implementation"` → `lazy-check-tasks.csv`
    - Use columns:
      `ID, Feature_Name, Category, Status, Description, Dependencies, Implementation_Notes`
    - Start rows with `Status=Todo`.

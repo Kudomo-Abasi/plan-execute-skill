@@ -36,7 +36,7 @@ For large-scale work, it supports a **multi-agent mode** that runs audits across
    - Read your project rules (`AGENTS.md`, `CLAUDE.md`, etc.)
    - Explore the relevant code
    - Present a plan for your approval
-   - Write `plan-execute-tasks.csv`
+   - Write a goal-named task CSV (e.g. `dark-mode-tasks.csv`)
    - Execute each task in order, verifying as it goes
    - Report the summary
 

@@ -54,7 +54,8 @@ instead of this generic one.
    dependencies.
 3. **Present the plan** — If the repo requires approval before implementation,
    stop and wait for confirmation. Otherwise proceed unless blocked.
-4. **Write `plan-execute-tasks.csv`** — Create in project root. Columns:
+4. **Write a task CSV** — Create in project root. **Name based on the goal** (kebab-case slug):
+   `"Add dark mode"` → `dark-mode-tasks.csv`. Columns:
    `ID, Feature_Name, Category, Status, Description, Dependencies, Implementation_Notes`.
    Start rows with `Status=Todo`.
 5. **Execute in order** — Mark `In Progress` → implement → verify → mark
